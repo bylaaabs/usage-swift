@@ -35,4 +35,4 @@ building. it moved here from usaaage's `mac/UsaaageKit` on 2026-10-23, and both 
 
 ## licence
 
-[apache license 2.0](LICENSE) for the code. the laaabs. marks and the marks of the clients are not covered by it: see [LICENSE](LICENSE).
+[apache license 2.0](LICENSE) for the code. the laaabs. marks and the marks of the clients are not covered by it: see [NOTICE](NOTICE).
